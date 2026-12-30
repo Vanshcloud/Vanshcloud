@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vanshtomarr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:vanshwar@gmail.com"><img src="https://img.shields.io/badge/Email-21262d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/vanshtomarr"><img src="https://img.shields.io/badge/LinkedIn-238636?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:vanshwar@gmail.com"><img src="https://img.shields.io/badge/Email-238636?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <p align="center">
