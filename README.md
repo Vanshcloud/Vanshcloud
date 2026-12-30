@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="834" alt="Vansh Tomar. Ridgeline chart where every line is a day of commits, plotted by hour" />
+  <img src="./assets/banner.svg" width="834" alt="Vansh Tomar. Signal over noise." />
 </p>
 
 <p align="center">
