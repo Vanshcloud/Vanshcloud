@@ -65,10 +65,10 @@
 
 <!--START_SECTION:commit-times-->
 <table align="center"><tr><td><b>Built after noon.</b><pre>
-1  🌞 Morning       2 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░     0.6%
-2  🌆 Daytime     189 commits   █████████████░░░░░░░░░░░░    52.8%
-3  🌃 Evening     105 commits   ███████░░░░░░░░░░░░░░░░░░    29.3%
-4  🌙 Night        62 commits   ████░░░░░░░░░░░░░░░░░░░░░    17.3%
+1  Morning         2 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░     0.6%
+2  Daytime       189 commits   █████████████░░░░░░░░░░░░    52.5%
+3  Evening       107 commits   ███████░░░░░░░░░░░░░░░░░░    29.7%
+4  Night          62 commits   ████░░░░░░░░░░░░░░░░░░░░░    17.2%
 </pre></td></tr></table>
 <!--END_SECTION:commit-times-->
 

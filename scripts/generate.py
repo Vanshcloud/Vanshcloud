@@ -31,10 +31,10 @@ LOCAL = timezone(timedelta(hours=5, minutes=30))
 ROOT = Path(__file__).resolve().parent.parent
 
 BUCKETS = (
-    ("🌞 Morning", 6, 12, "Built before noon."),
-    ("🌆 Daytime", 12, 18, "Built after noon."),
-    ("🌃 Evening", 18, 24, "Built after dark."),
-    ("🌙 Night", 0, 6, "Built after midnight."),
+    ("Morning", 6, 12, "Built before noon."),
+    ("Daytime", 12, 18, "Built after noon."),
+    ("Evening", 18, 24, "Built after dark."),
+    ("Night", 0, 6, "Built after midnight."),
 )
 
 
