@@ -1,4 +1,6 @@
-<h1 align="center">Vansh Tomar</h1>
+<p align="center">
+  <img src="./assets/banner.svg" width="834" alt="Vansh Tomar. Ridgeline chart where every line is a day of commits, plotted by hour" />
+</p>
 
 <p align="center">
   <b>CSE undergrad at MAIT, Delhi · applied ML and full-stack</b><br>
