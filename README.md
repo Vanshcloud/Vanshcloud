@@ -64,7 +64,7 @@
 </p>
 
 <!--START_SECTION:commit-times-->
-<table align="center"><tr><td><b>I'm an early 🐤</b><pre>
+<table align="center"><tr><td><b>Peak commit hours: 🌆 Daytime, 12:00–18:00 IST</b><pre>
 1  🌞 Morning       1 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░     0.3%
 2  🌆 Daytime     184 commits   █████████████░░░░░░░░░░░░    52.3%
 3  🌃 Evening     105 commits   ███████░░░░░░░░░░░░░░░░░░    29.8%

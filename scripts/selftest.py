@@ -41,8 +41,15 @@ assert table.startswith('<table align="center">') and "<pre>" in table
 assert "\n\n" not in table, "a blank line drops GitHub back into markdown mid-block"
 
 # The headline follows the commits rather than being decoration.
-assert "early" in commit_table(morning_heavy, True)
-assert "Night" in commit_table(Counter({23: 5}), True)
+# The heading names the busiest bucket: one morning commit must not outvote an
+# afternoon full of them.
+for hours, peak in (
+    ({7: 5, 13: 1}, "🌞 Morning, 06:00–12:00"),
+    ({7: 1, 13: 184, 19: 105, 1: 62}, "🌆 Daytime, 12:00–18:00"),
+    ({23: 5}, "🌃 Evening, 18:00–24:00"),
+    ({1: 5}, "🌙 Night, 00:00–06:00"),
+):
+    assert f"<b>Peak commit hours: {peak} IST</b>" in commit_table(Counter(hours), True)
 
 # Only days with commits are shelled, and only they move. A grid where the
 # empty squares twitch has something firing at nothing.

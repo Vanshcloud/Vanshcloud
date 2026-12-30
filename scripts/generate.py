@@ -131,9 +131,9 @@ def commit_table(hours: Counter, private: bool) -> str:
         bar = "█" * filled + "░" * (width - filled)
         lines.append(f"{index}  {label:<12}{count:>5} commits   {bar}   {share * 100:>5.1f}%")
 
-    morning = counts[0][1] + counts[1][1]
-    night = counts[2][1] + counts[3][1]
-    title = "I'm a Night 🦉" if night > morning else "I'm an early 🐤"
+    # Name the busiest bucket itself, so the heading cannot contradict the bars.
+    label, start, end = BUCKETS[max(range(len(counts)), key=lambda i: counts[i][1])]
+    title = f"Peak commit hours: {label}, {start:02}:00–{end:02}:00 IST"
     # A run without a PAT counts a strict subset of the commits. Saying which
     # subset beats publishing the smaller number as though it were the whole.
     note = "" if private else (
