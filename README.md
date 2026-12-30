@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="834" alt="Vansh Tomar. Signal over noise." />
+  <img src="./assets/signal.svg" width="834" alt="Vansh Tomar. Signal over noise." />
 </p>
 
 <p align="center">
