@@ -31,10 +31,10 @@ LOCAL = timezone(timedelta(hours=5, minutes=30))
 ROOT = Path(__file__).resolve().parent.parent
 
 BUCKETS = (
-    ("🌞 Morning", 6, 12),
-    ("🌆 Daytime", 12, 18),
-    ("🌃 Evening", 18, 24),
-    ("🌙 Night", 0, 6),
+    ("🌞 Morning", 6, 12, "Built before noon."),
+    ("🌆 Daytime", 12, 18, "Built after noon."),
+    ("🌃 Evening", 18, 24, "Built after dark."),
+    ("🌙 Night", 0, 6, "Built after midnight."),
 )
 
 
@@ -120,7 +120,7 @@ def commit_hours() -> tuple[Counter, bool]:
 def commit_table(hours: Counter, private: bool) -> str:
     counts = [
         (label, sum(hours[h] for h in range(start, end)))
-        for label, start, end in BUCKETS
+        for label, start, end, _ in BUCKETS
     ]
     total = sum(count for _, count in counts) or 1
     width = 25
@@ -131,9 +131,8 @@ def commit_table(hours: Counter, private: bool) -> str:
         bar = "█" * filled + "░" * (width - filled)
         lines.append(f"{index}  {label:<12}{count:>5} commits   {bar}   {share * 100:>5.1f}%")
 
-    # Name the busiest bucket itself, so the heading cannot contradict the bars.
-    label, start, end = BUCKETS[max(range(len(counts)), key=lambda i: counts[i][1])]
-    title = f"Peak commit hours: {label}, {start:02}:00–{end:02}:00 IST"
+    # The busiest bucket picks the line, so the heading cannot contradict the bars.
+    title = BUCKETS[max(range(len(counts)), key=lambda i: counts[i][1])][3]
     # A run without a PAT counts a strict subset of the commits. Saying which
     # subset beats publishing the smaller number as though it were the whole.
     note = "" if private else (

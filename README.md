@@ -64,7 +64,7 @@
 </p>
 
 <!--START_SECTION:commit-times-->
-<table align="center"><tr><td><b>Peak commit hours: 🌆 Daytime, 12:00–18:00 IST</b><pre>
+<table align="center"><tr><td><b>Built after noon.</b><pre>
 1  🌞 Morning       2 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░     0.6%
 2  🌆 Daytime     189 commits   █████████████░░░░░░░░░░░░    52.8%
 3  🌃 Evening     105 commits   ███████░░░░░░░░░░░░░░░░░░    29.3%
